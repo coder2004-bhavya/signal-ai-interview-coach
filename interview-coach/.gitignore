@@ -1,0 +1,15 @@
+# backend
+__pycache__/
+*.pyc
+.env
+backend/.env
+venv/
+.venv/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+.DS_Store
